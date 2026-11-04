@@ -13,6 +13,15 @@ time, endless spirals, a voice scrambler, hidden stations whistling as you tune 
 selcall bursts and Morse chimes, bitcrush, stutter and dropouts; switch 2 freezes or loops
 whatever's coming in so you can play the effects on it. Stereo in, stereo out.
 
+## Demos
+
+[![A noisy tune with bit-chifter and Plooper](https://i.ytimg.com/vi/cV2R_aQUSlo/hqdefault.jpg)](https://www.youtube.com/watch?v=cV2R_aQUSlo)
+[![bit-chifter with a guitar loop](https://i.ytimg.com/vi/zc98IeujuoQ/hqdefault.jpg)](https://www.youtube.com/watch?v=zc98IeujuoQ)
+
+- [A noisy tune with bit-chifter and Plooper](https://www.youtube.com/watch?v=cV2R_aQUSlo)
+  ([Plooper](https://github.com/billwolfhub/plooper) is our looper for the Daisy Patch)
+- [bit-chifter with a guitar loop](https://www.youtube.com/watch?v=zc98IeujuoQ)
+
 ## Hardware
 
 - A Synthux Simple Touch with a Daisy Seed (tested with a Seed 1.2, PCM3060 codec).
@@ -149,7 +158,6 @@ held.
   afterwards): `hwtest/` prints the analog inputs, both switches and the pads; `padtest/`
   each pad's raw touch strength; `leveltest/` the input levels, with a test tone or
   passthrough on switch 1.
-- **Design history:** `docs/` (see `docs/README.md`).
 
 ### Hardware notes (measured)
 
